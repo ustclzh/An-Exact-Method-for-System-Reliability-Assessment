@@ -1,0 +1,4 @@
+{
+  "name": "System Reliability Assessment (Octave)",
+  "install": "sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends octave octave-statistics && octave --eval \"pkg load statistics; disp('octave + statistics ready')\""
+}
